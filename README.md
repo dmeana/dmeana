@@ -18,7 +18,7 @@
 
 ## 📫 Contacto
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos%20Hidalgo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]()
+[![LinkedIn]()]()
 
 ---
 
