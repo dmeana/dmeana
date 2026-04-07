@@ -74,13 +74,6 @@
 - 📊 Análisis de datos y predicción  
 - 🔗 Integración IA + APIs + bases de datos  
 
-## 🎓 Docencia
-
-- 👨‍🏫 Profesor de Programación e Inteligencia Artificial  
-- 📚 Desarrollo de materiales didácticos  
-- 🎯 Proyectos reales para estudiantes  
-- 🧠 Mentoría en IA y desarrollo profesional  
-- 🏢 Colaboración con centros educativos y empresas  
 
 ---
 
@@ -92,31 +85,17 @@
 
 ## 📂 Proyectos destacados
 
-### 🤖 Plataforma IA (Lore)
-Sistema para escritores con:
-- Estructuración narrativa
-- IA para generación y reescritura
-- RAG contextual
-- API con FastAPI
+### 
 
-### 🚇 Automatización Metro Bilbao
-- Análisis de datos
-- Predicción de afluencia
-- Automatización de procesos
+### 
 
-### 📦 API Logística
-- Gestión de envíos
-- Integración con base de datos
-- Endpoints REST reales
+
+###
+
 
 ---
 
 ## 🧩 En qué estoy trabajando ahora
-
-- 🔧 Sistemas multi-agente con IA  
-- 🧠 Mejora de rendimiento en LLMs locales  
-- 🏗️ Proyectos educativos con impacto real  
-- 🌐 Integración IA + web (WordPress + APIs)  
 
 ---
 
