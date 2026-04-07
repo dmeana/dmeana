@@ -1,25 +1,24 @@
 # Hola, soy Diego Meana
 
-🎓 Estudiante de Inteligencia Artificial y Big Data 
 🤖 Técnico superior en Robótica y Automatización industrial  
 💻 Especialzandose en IA y Big Data
-📍 Castro-Urdiales, Cantabria, España  
+📍 Castro-Urdiales - Cantabria, España  
 
 ---
 
 ## 🚀 Sobre mí
 
-- 👨‍🏫 Docente en Inteligencia Artificial y Desarrollo de Software  
-- 🧠 Enfocado en **IA aplicada a negocio (automatización, NLP, visión)**  
+- 🎓 Estudiante del grado de especialización de IA y Big Data
+- 🧠 Enfocado en **IA aplicada a negocio (automatización, NLP, visión artificial)**
 - ⚙️ Desarrollo APIs con **FastAPI + Python + SQL**  
-- 🧪 Trabajo con **LLMs locales (Ollama, RAG, embeddings)**  
-- 🧰 Experiencia en entornos reales con estudiantes y empresas  
+- 🧪 Trabajo con **LLMs locales (Ollama, RAG, embeddings)**
+- 💻 Tratamiento de datos y elaboración de procesos ETL mediante herramientas de almacenamiento y procesamiento de datos distribuido enfocado en Big Data   
 
 ---
 
 ## 📫 Contacto
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos%20Hidalgo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carloshidalgogarcia/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos%20Hidalgo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]()
 
 ---
 
@@ -61,7 +60,6 @@
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![VSCode](https://img.shields.io/badge/-VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
